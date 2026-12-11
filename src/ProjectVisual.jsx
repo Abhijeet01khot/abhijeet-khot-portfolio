@@ -1,6 +1,7 @@
 import React from 'react';
 
 export const findings = {
+  'f1-performance-intelligence': 'Python loads race data from the Jolpica API into MySQL. Seven analytical views support the season analysis, and a seven-page Power BI report lets readers explore standings, qualifying and sprint results.',
   'intellireport-ai': 'The review dashboard lets a reader inspect feedback on an existing document. For new reports, separate agents handle outlining, drafting, checking and citation before the report is exported.',
   retailpulse: 'Raw synthetic orders enter the bronze layer. PySpark cleans and validates records in silver. Gold aggregates those records so that SQL queries can answer business questions using consistent inputs.',
   classoptima: 'I added controls for filtering the weekly timetable and inspecting a single class slot. Conflict highlighting helps a reviewer spot overlapping assignments while staying in the timetable view.',
@@ -11,6 +12,13 @@ export function ProjectVisual({ project }) {
   switch (project.id) {
     case 'intellireport-ai':
       return <figure className="artifact"><img src="/images/report-review.png" alt="IntelliReport AI document review results" /><figcaption>Document review · Application screenshot</figcaption></figure>;
+    case 'f1-performance-intelligence':
+      return (
+        <figure className="artifact">
+          <img src="/images/f1-season-overview.png" alt="Power BI season overview comparing 2025 Formula 1 driver and constructor standings" />
+          <figcaption>2025 season overview · Power BI dashboard</figcaption>
+        </figure>
+      );
     case 'retailpulse':
       return <figure className="artifact"><div className="layers">{['Bronze|Raw orders', 'Silver|Validated rows', 'Gold|SQL aggregates'].map(item => {
         const [layer, result] = item.split('|');
