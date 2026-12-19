@@ -2,8 +2,8 @@ export const projects = [
   {
     id: 'insightforge-ai',
     github: 'https://github.com/Abhijeet01khot/InsightForge-AI',
-    demo: '/demo/insightforge-ai',
-    demoLabel: 'Open live demo',
+    demo: 'https://insightforge-ai-3l2u.onrender.com/',
+    demoLabel: 'Live app',
     title: 'InsightForge AI',
     category: ['Analytics', 'Software'],
     featured: true,
