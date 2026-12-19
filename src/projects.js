@@ -1,6 +1,8 @@
 export const projects = [
   {
     id: 'insightforge-ai',
+    demo: '/demo/insightforge-ai',
+    demoLabel: 'Open live demo',
     title: 'InsightForge AI',
     category: ['Analytics', 'Software'],
     featured: true,
