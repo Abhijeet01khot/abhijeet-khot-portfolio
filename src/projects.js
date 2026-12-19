@@ -1,6 +1,7 @@
 export const projects = [
   {
     id: 'insightforge-ai',
+    github: 'https://github.com/Abhijeet01khot/InsightForge-AI',
     demo: '/demo/insightforge-ai',
     demoLabel: 'Open live demo',
     title: 'InsightForge AI',
