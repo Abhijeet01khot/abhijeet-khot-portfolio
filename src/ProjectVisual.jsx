@@ -10,6 +10,13 @@ export const findings = {
 
 export function ProjectVisual({ project }) {
   switch (project.id) {
+    case 'insightforge-ai':
+      return (
+        <figure className="artifact">
+          <img src="/images/insightforge-dashboard.png" alt="InsightForge dashboard showing the spreadsheet upload form beside a completed sample.csv analysis with three rows and three columns." />
+          <figcaption>Upload a spreadsheet, reopen its findings, or download the PDF from Saved analyses.</figcaption>
+        </figure>
+      );
     case 'intellireport-ai':
       return <figure className="artifact"><img src="/images/report-review.png" alt="IntelliReport AI document review results" /><figcaption>Document review · Application screenshot</figcaption></figure>;
     case 'f1-performance-intelligence':
