@@ -1,4 +1,14 @@
 export const projects = [
+  {
+    id: 'insightforge-ai',
+    title: 'InsightForge AI',
+    category: ['Analytics', 'Software'],
+    featured: true,
+    summary: 'A private workspace for turning CSV and Excel files into charts, business findings and PDF reports.',
+    stack: 'Python · FastAPI · Pandas · MySQL · Plotly · Docker',
+    detail: 'Python calculates revenue totals, category contributions and monthly changes. On the three-row sample, Laptop accounts for 1,200 of 1,770 in revenue (67.8%). An optional Gemini integration selects from calculated findings, and the server checks each selection before displaying it. Users can reopen saved analyses and export reports from their own account.',
+    visual: 'Sample revenue · Laptop 1,200 · Monitor 450 · Keyboard 120',
+  },
   {id:'intellireport-ai', title:'IntelliReport AI', category:['AI Agents','Software'], featured:true, summary:'A multi-agent workflow for researching, writing and reviewing reports.', stack:'Python · LangGraph · Gemini · Streamlit', detail:'Seven specialized agents coordinate report generation, from research and outlining to writing, citations and review. The application also reviews existing PDF and Word documents.', github:'https://github.com/Abhijeet01khot/IntelliReport-AI', demo:'https://intellireport-ai-jgxptgtt7yup22giykkjae.streamlit.app/', visual:'Research → Write → Review'},
   {id:'retailpulse', title:'RetailPulse', category:['Data Engineering','Analytics'], featured:true, summary:'Turning raw retail orders into clean, analytics-ready data.', stack:'Python · PySpark · SQL', detail:'A retail data pipeline using synthetic orders, validation checks and layered transformations to produce business-ready datasets.', github:'https://github.com/Abhijeet01khot/RetailPulse', demo:'https://abhijeet01khot.github.io/RetailPulse/', visual:'Bronze → Silver → Gold'},
   {id:'classoptima', title:'ClassOptima', category:['Software'], featured:true, summary:'A team-built platform for college timetable scheduling.', stack:'React · Node.js · MongoDB', detail:'A team project for scheduling classes and sharing timetables. My contribution focused on the timetable interface, including schedule filters, class-slot details and visual indicators for conflicts.', github:'https://github.com/shubhamgabhane1104/ClassOptima', visual:'Schedule → Inspect → Resolve', team:true},
