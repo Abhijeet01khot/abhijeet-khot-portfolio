@@ -1,5 +1,18 @@
 export const projects = [
   {
+    id: 'stocksight',
+    title: 'StockSight',
+    category: ['Analytics', 'Data Engineering'],
+    featured: true,
+    github: 'https://github.com/Abhijeet01khot/retail-stockout-risk-inventory-analytics',
+    demo: 'https://abhijeet01khot.github.io/retail-stockout-risk-inventory-analytics/',
+    demoLabel: 'Try simulator',
+    summary: 'Which five products should a store check at noon? A weekly backtest identified 3,427 more stockouts at the same workload.',
+    stack: 'Python · PostgreSQL · DuckDB · scikit-learn · LightGBM',
+    detail: 'I built a warehouse of 4.5 million retail records and ranked products across 898 stores using only information available by noon. In a later week, LightGBM found 14,187 stockouts in 31,382 simulated checks. A 28-day history rule found 10,760. I verified the rankings independently in SQL.',
+    visual: 'Inspection precision by strategy',
+  },
+  {
     id: 'insightforge-ai',
     github: 'https://github.com/Abhijeet01khot/InsightForge-AI',
     demo: 'https://insightforge-ai-3l2u.onrender.com/',

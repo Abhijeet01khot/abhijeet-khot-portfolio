@@ -1,6 +1,7 @@
 import React from 'react';
 
 export const findings = {
+  stocksight: 'The interactive simulator compares zero to ten daily checks per store. Adjust the cost and success assumptions to see when one more inspection pays for itself. Financial outcomes are hypothetical.',
   'f1-performance-intelligence': 'Python loads race data from the Jolpica API into MySQL. Seven analytical views support the season analysis, and a seven-page Power BI report lets readers explore standings, qualifying and sprint results.',
   'intellireport-ai': 'The review dashboard lets a reader inspect feedback on an existing document. For new reports, separate agents handle outlining, drafting, checking and citation before the report is exported.',
   retailpulse: 'Raw synthetic orders enter the bronze layer. PySpark cleans and validates records in silver. Gold aggregates those records so that SQL queries can answer business questions using consistent inputs.',
@@ -10,6 +11,20 @@ export const findings = {
 
 export function ProjectVisual({ project }) {
   switch (project.id) {
+    case 'stocksight':
+      return (
+        <figure className="artifact">
+          <div className="cuisines">
+            {[['LightGBM', 45.21], ['Logistic regression', 39.83], ['28-day history', 34.29], ['Morning bestsellers', 26.99]].map(([name, rate]) => (
+              <div key={name}>
+                <small>{name} · {rate}%</small>
+                <meter aria-label={name + ' precision'} min="0" max="100" value={rate} />
+              </div>
+            ))}
+          </div>
+          <figcaption>Share of checks that identified a stockout · June 26 to July 2, 2024</figcaption>
+        </figure>
+      );
     case 'insightforge-ai':
       return (
         <figure className="artifact">
