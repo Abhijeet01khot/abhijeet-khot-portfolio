@@ -1,7 +1,16 @@
 import React from 'react';
 
 export const findings = {
-  stocksight: 'The interactive simulator compares zero to ten daily checks per store. Adjust the cost and success assumptions to see when one more inspection pays for itself. Financial outcomes are hypothetical.',
+  stocksight: (
+    <>
+      The simulator compares up to ten daily checks per store using hypothetical labor costs and intervention success rates.
+      {' '}The four-page Power BI report covers inspection results, shelf availability, hidden demand and staffing trade-offs.
+      <br />
+      <a className="text-link" href="https://raw.githubusercontent.com/Abhijeet01khot/retail-stockout-risk-inventory-analytics/main/powerbi/StockSight-Executive.pbix">Download Power BI report (.pbix)</a>
+      {' · '}
+      <a className="text-link" href="https://github.com/Abhijeet01khot/retail-stockout-risk-inventory-analytics/blob/main/output/pdf/StockSight-Case-Study.pdf">View case study</a>
+    </>
+  ),
   'f1-performance-intelligence': 'Python loads race data from the Jolpica API into MySQL. Seven analytical views support the season analysis, and a seven-page Power BI report lets readers explore standings, qualifying and sprint results.',
   'intellireport-ai': 'The review dashboard lets a reader inspect feedback on an existing document. For new reports, separate agents handle outlining, drafting, checking and citation before the report is exported.',
   retailpulse: 'Raw synthetic orders enter the bronze layer. PySpark cleans and validates records in silver. Gold aggregates those records so that SQL queries can answer business questions using consistent inputs.',
